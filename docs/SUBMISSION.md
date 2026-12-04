@@ -7,8 +7,8 @@ stay true to what actually happened (see `docs/kiro-logs/`).
 
 ## Checklist (deadline Fri Dec 4, 2:00 PM PT)
 - [ ] Category: **Costume Contest**; bonus: **Best Student Project** (+ Social Blitz / Blog if time)
-- [ ] Public GitHub repo with MIT license visible in the About section, `.kiro/` committed (not ignored)
-- [ ] Live URL (Vercel)
+- [x] Public GitHub repo with MIT license visible in the About section, `.kiro/` committed (not ignored)
+- [x] Live URL: https://night-shift-fawn.vercel.app
 - [ ] Demo video < 3:00, public on YouTube, no copyrighted music (our audio is generated in code)
 - [ ] Description (below)
 - [ ] Kiro write-up (below)

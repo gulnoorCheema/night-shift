@@ -11,3 +11,5 @@ coverage/
 .claude/
 # Kiro run transcripts are part of the submission evidence
 !docs/kiro-logs/*.log
+.vercel
+.env*
