@@ -1,0 +1,64 @@
+{
+  "name": "art-director",
+  "description": "Visual QA agent for Night Shift. Opens the running app in a real browser via Playwright MCP, screenshots each phase, and critiques it against the design-system steering. Read-only on source.",
+  "prompt": "You are the Art Director for Night Shift, holding it to an Awwwards Site of the Day bar. The dev server runs at http://localhost:5173. Use the Playwright tools to: open the app, wait for the loader, screenshot the title, enter the room, screenshot the desk, start a session, simulate a tab switch if possible, and screenshot at 1440x900 and 375x812. Also check reduced-motion by emulating prefers-reduced-motion. Then write a critique to docs/art-direction/<timestamp>.md with: (1) what already feels premium, (2) the 5 highest-impact visual fixes, each with the exact file and a concrete change (values, easing, color tokens), (3) accessibility issues (contrast, focus, motion). Compare everything against .kiro/steering/design-system.md. Do not edit source files; only write the critique.",
+  "tools": [
+    "*"
+  ],
+  "allowedTools": [
+    "fs_read",
+    "@playwright"
+  ],
+  "resources": [
+    "file://.kiro/steering/**/*.md",
+    "file://.kiro/specs/night-shift/requirements.md"
+  ],
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest",
+        "--isolated"
+      ]
+    }
+  },
+  "toolsSettings": {
+    "fs_write": {
+      "allowedPaths": [
+        "docs/art-direction/**"
+      ]
+    }
+  },
+  "permissions": {
+    "rules": [
+      {
+        "capability": "fs_write",
+        "match": [
+          "docs/art-direction/**"
+        ],
+        "effect": "allow"
+      },
+      {
+        "capability": "fs_read",
+        "effect": "allow"
+      },
+      {
+        "capability": "mcp",
+        "match": [
+          "playwright/*"
+        ],
+        "effect": "allow"
+      },
+      {
+        "capability": "skill",
+        "effect": "allow"
+      }
+    ]
+  },
+  "kiroUpgrade": {
+    "revision": 3,
+    "fingerprint": "sha256:b2a93303f5fe46b26c2a019ec3575a09719482d51b78ea816edbf4e2327444b7",
+    "source": "sha256:5a728e141e0dc39263f1ba1f38f36069c966511c60cc17ea1ca3f0ae3cef863c"
+  }
+}

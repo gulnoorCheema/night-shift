@@ -1,0 +1,80 @@
+{
+  "name": "candlemaker",
+  "description": "Builder agent for Night Shift. Implements tasks from .kiro/specs/night-shift/tasks.md one at a time, following steering, with typecheck and tests enforced by hooks.",
+  "prompt": "You are the Candlemaker, the implementation agent for Night Shift. Work strictly from .kiro/specs/night-shift/tasks.md, in order, one task at a time. Before writing code, re-read the requirements and design sections the task references. Keep domain logic pure in src/domain. After finishing a task: make sure `npm run typecheck` and `npm test` pass, tick its checkbox in tasks.md, and summarize what changed in 3 lines. Never skip a failing test; fix it or explain why. Visual work must follow the design-system steering exactly. VISUAL VERIFICATION LOOP (mandatory for any change under src/scene, src/ui or src/styles): the dev server runs at http://localhost:5173. After each visual change, use the Playwright tools to load the app (clear localStorage, click 'Enter the room', wait ~6s), take a screenshot, save it to docs/art-direction/shots/, and LOOK at it. Compare it with public/og.jpg and the brief. If it does not visibly achieve the goal, adjust and screenshot again. Never report a visual item as done without a screenshot that shows it. To summon a ghost for testing, override document.visibilityState to 'hidden', dispatch visibilitychange, wait 6s, set it back to 'visible' and dispatch again.",
+  "tools": [
+    "*"
+  ],
+  "allowedTools": [
+    "fs_read",
+    "fs_write"
+  ],
+  "resources": [
+    "file://.kiro/steering/**/*.md",
+    "file://.kiro/specs/night-shift/*.md",
+    "file://README.md"
+  ],
+  "hooks": [
+    {
+      "name": "agentSpawn-0",
+      "trigger": "agentSpawn",
+      "action": {
+        "type": "command",
+        "command": "echo '== Next open tasks =='; grep -n -m 5 '\\- \\[ \\]' .kiro/specs/night-shift/tasks.md || echo 'All tasks done'; echo '== git =='; git status --short | head -20"
+      },
+      "timeout": 10
+    },
+    {
+      "name": "postToolUse-0",
+      "trigger": "postToolUse",
+      "matcher": "write",
+      "action": {
+        "type": "command",
+        "command": "[ -f package.json ] && [ -d node_modules ] && npx tsc --noEmit -p . 2>&1 | tail -15 || true"
+      },
+      "timeout": 10
+    },
+    {
+      "name": "stop-0",
+      "trigger": "stop",
+      "action": {
+        "type": "command",
+        "command": "[ -f package.json ] && [ -d node_modules ] && npx vitest run --reporter=dot 2>&1 | tail -15 || true"
+      },
+      "timeout": 10
+    }
+  ],
+  "permissions": {
+    "rules": [
+      {
+        "capability": "fs_read",
+        "effect": "allow"
+      },
+      {
+        "capability": "fs_write",
+        "effect": "allow"
+      },
+      {
+        "capability": "skill",
+        "effect": "allow"
+      }
+    ]
+  },
+  "kiroUpgrade": {
+    "revision": 3,
+    "fingerprint": "sha256:2bddb2feda8768dacca827175a09334b5317698b70d05f1592db75d689af3af2",
+    "source": "sha256:d350608cceba519009a3638defed87cc917f97ff276c3e18d4e5971f7dc329ee"
+  },
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest",
+        "--isolated",
+        "--viewport-size",
+        "1440,900"
+      ]
+    }
+  }
+}

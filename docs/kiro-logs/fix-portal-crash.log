@@ -1,0 +1,93 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+I'll fix the Portal crash, add an error boundary, and update the steering rules.
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+Let me read all the relevant files before making changes.
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+Now let me check for other scene files that might use react-dom APIs:
+[tool] Find react-dom or DOM API usage inside scene components
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+Good — only `Bookshelf.tsx` has the problem. Now I have everything I need. Let me look at the SessionRecord type for the store addition:
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+Now I have everything. Let me execute all three changes in parallel:
+
+**1.** Add `hoveredTome` to the store, **2.** Rewrite `Bookshelf.tsx` without portals, **3.** Add a `TomeOverlay` component to the HUD layer, **4.** Add `SceneErrorBoundary` wrapping the Canvas, **5.** Update the steering rule.
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+Now rewrite `Bookshelf.tsx` without any portals:
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+Now create `TomeOverlay.tsx` in `src/ui/`:
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+Now create the `SceneErrorBoundary`:
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+Now wire `TomeOverlay` and `SceneErrorBoundary` into `App.tsx`:
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+Now update the steering rule in `tech.md`:
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+Now verify typecheck and tests pass:
+[tool] Run TypeScript type check
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run test suite
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+All 98 tests pass. Let me do a quick build check too:
+[tool] Verify production build succeeds
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Build is clean. Here's the summary:
+
+**What changed:**
+
+1. **`Bookshelf.tsx`** — removed `createPortal` and all react-dom imports; hover state is now written to the zustand store via `setHoveredTome({ record, screenX, screenY })` and cleared on pointer-leave. Also fixed a non-determinism bug (replaced `Math.random()` for spine width with a seeded hash).
+
+2. **`src/ui/TomeOverlay.tsx`** (new) + **`App.tsx`** — the tooltip and SR-only tome list now render in the DOM layer outside `<Canvas>` via a new `<TomeOverlay />` component; `App.tsx` mounts it alongside the HUD. The Canvas is wrapped in `<SceneErrorBoundary>` (new `src/ui/SceneErrorBoundary.tsx`) which catches any future scene crash and renders a minimal SVG candle with a "3D scene unavailable" message while keeping the HUD and timer alive.
+
+3. **`.kiro/steering/tech.md`** — added an explicit Hard Rule: never use react-dom APIs or DOM elements inside `<Canvas>`; DOM overlays belong in `src/ui/`; drei `<Html>` is the only exception; hover data flows via the zustand store.
+EXIT 0

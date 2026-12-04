@@ -1,0 +1,30 @@
+:root {
+  /* Color tokens */
+  --ink: #07080c;
+  --night: #0e1220;
+  --moon: #c9d4ff;
+  --parchment: #efe6d2;
+  --ember: #ff9a3c;
+  --flame: #ffd27a;
+  --ecto: #9fffe0;
+  --dawn: #ffb3a1;
+
+  /* Typography */
+  --font-display: "Cormorant Garamond", "Fraunces", serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Spacing */
+  --margin: 32px;
+  --margin-mobile: 16px;
+
+  /* Focus ring */
+  --focus-ring: 2px solid var(--ember);
+  --focus-offset: 3px;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --margin: var(--margin-mobile);
+  }
+}

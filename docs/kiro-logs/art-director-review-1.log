@@ -1,0 +1,254 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+I'll start by loading the necessary tools and examining the design system, then systematically capture all the screenshots before writing the critique.
+[tool] Tool Load
+[tool] status: Completed
+[tool] Tool Load
+[tool] status: Completed
+[tool] Tool Load
+[tool] status: Completed
+[tool] Tool Load
+[tool] status: Completed
+[tool] Tool Load
+[tool] status: Completed
+[tool] Tool Load
+[tool] status: Completed
+[tool] Tool Load
+[tool] status: Completed
+[tool] Tool Load
+[tool] status: Completed
+[tool] Tool Load
+[tool] status: Completed
+Now let me read the design system and create the screenshots directory:
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Create screenshots directory
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now I'll capture all the necessary screenshots following the experience flow. Let me start by resizing to 1440x900 and navigating to the app.
+[tool] @playwright/browser_resize
+[tool] status: InProgress
+[tool] @playwright/browser_evaluate
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Failed: @playwright/browser_evaluate
+[tool] @playwright/browser_navigate
+[tool] status: InProgress
+[tool] status: Completed
+[tool] @playwright/browser_evaluate
+[tool] status: InProgress
+[tool] status: Completed
+[tool] @playwright/browser_wait_for
+[tool] status: InProgress
+[tool] status: Completed
+[tool] @playwright/browser_take_screenshot
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+Good — the loader has completed and the title screen is showing. Let me screenshot it properly, then proceed through the flow.
+[tool] @playwright/browser_take_screenshot
+[tool] status: InProgress
+[tool] status: Completed
+Now click "Enter the room" and wait for the camera arrival:
+[tool] @playwright/browser_click
+[tool] status: InProgress
+[tool] status: Completed
+[tool] @playwright/browser_wait_for
+[tool] status: InProgress
+[tool] status: Completed
+[tool] @playwright/browser_take_screenshot
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+Good — the room is loaded. I can see the 3D scene with the window, candle on the desk, task input, duration controls, and "Light the candle" CTA. Now I'll take a snapshot to find the task input, type a task, then start a session.
+[tool] @playwright/browser_snapshot
+[tool] status: InProgress
+[tool] status: Completed
+[tool] @playwright/browser_type
+[tool] status: InProgress
+[tool] status: Failed: @playwright/browser_type
+[tool] @playwright/browser_type
+[tool] status: InProgress
+[tool] status: Failed: @playwright/browser_type
+[tool] @playwright/browser_type
+[tool] status: InProgress
+[tool] status: Completed
+[tool] @playwright/browser_take_screenshot
+[tool] status: InProgress
+[tool] status: Completed
+Now click "Light the candle" (or press Space) to start the session:
+[tool] @playwright/browser_click
+[tool] status: InProgress
+[tool] status: Completed
+[tool] @playwright/browser_wait_for
+[tool] status: InProgress
+[tool] status: Completed
+[tool] @playwright/browser_take_screenshot
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+Perfect — the candle is lit and the session is running. Now I need to trigger a ghost by simulating a tab switch. I'll use JavaScript to dispatch visibilitychange events.
+[tool] @playwright/browser_evaluate
+[tool] status: InProgress
+[tool] status: Completed
+[tool] @playwright/browser_wait_for
+[tool] status: InProgress
+[tool] status: Completed
+[tool] @playwright/browser_take_screenshot
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+Ghost triggered successfully — GHOSTS: 1 is showing in `--ecto` green, the fog/ambient has shifted cooler and bluer. Now I'll capture the reduced-motion view, then the mobile viewport, then do a final look at the source files before writing the critique.
+[tool] @playwright/browser_emulate_media
+[tool] status: InProgress
+[tool] status: Completed
+[tool] @playwright/browser_wait_for
+[tool] status: InProgress
+[tool] status: Completed
+[tool] @playwright/browser_take_screenshot
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+Good — reduced-motion is active (visually the scene looks nearly identical to the motion version, which is a finding in itself). Now the mobile viewport:
+[tool] @playwright/browser_emulate_media
+[tool] status: InProgress
+[tool] status: Completed
+[tool] @playwright/browser_resize
+[tool] status: InProgress
+[tool] status: Completed
+[tool] @playwright/browser_wait_for
+[tool] status: InProgress
+[tool] status: Completed
+[tool] @playwright/browser_take_screenshot
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+All screenshots captured. Now let me read the key source files to inform a thorough critique.
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+Now let me read the remaining source files to complete the picture before writing the critique.
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Completed
+Now I have everything I need. Let me check the console error and do a final contrast check on the ghost count before writing the critique:
+[tool] Read browser console errors
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Calculate WCAG contrast ratios for key color pairs
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Calculate true blended contrast ratios for semi-transparent text
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check for missing referenced files
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Check for missing referenced files
+[tool] Read File
+[tool] status: InProgress
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Completed
+Now I have a complete picture. Let me write the critique document:
+[tool] Ensure docs directory exists
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Verify all output files are present
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+All 8 screenshots and the critique are written. Here's a summary of what was found and documented in `docs/art-direction/review-1.md`:
+
+---
+
+## What's already premium
+- The Cormorant Garamond timer at ~172px is typographically exactly right — film title card energy, not productivity app
+- The warm amber candle versus cold `--moon` blue window nails the design system's "one warm source" brief and matches `og.jpg` in color temperature
+- The post-processing stack (bloom with a 0.65 luminance threshold, 0.75 vignette, 0.04 grain) is disciplined and unusually complete for a web project
+- The ghost mechanic's cold color shift on tab-return is conceptually perfect — dread delivered through environment, not UI interruption
+- The title screen entrance has the right Saul Bass restraint
+
+---
+
+## The 5 highest-impact fixes
+
+| # | Problem | File(s) | Concrete change |
+|---|---|---|---|
+| 1 | **Empty desk** — no books, grimoire barely visible | `src/scene/Room.tsx`, `src/scene/Desk.tsx` | Move grimoire to `[0.72, 0.796, 0.15]`, add stacked book props at `[-0.25, 0.80, 0.1]`, pull bookshelf to `[-1.9, 1.0, -0.5]` |
+| 2 | **2×2 window = four monitors**, not gothic panes | `src/scene/WindowSky.tsx` | Replace one horizontal + one vertical bar with 3 asymmetric vertical dividers at −0.72/0/+0.75 and one horizontal at y=0.38 |
+| 3 | **Controls panel floats without containment** | `src/ui/Hud.module.css` | Apply `background: color-mix(in srgb, var(--night) 70%, transparent)`, `backdrop-filter: blur(16px)`, `border-radius: 12px` to `.controls`; upgrade `.primaryBtn` hover to ember glow shadow |
+| 4 | **Timer under-scaled** (12vw instead of spec'd 18vw) | `src/ui/Hud.module.css` | `font-size: clamp(96px, 18vw, 260px)`; push `.timerBlock` down to candle horizon with `padding-top: clamp(240px, 28vh, 340px)` |
+| 5 | **Moon is a flat disc; rain has rectangular hard edges** | `src/scene/WindowSky.tsx`, `src/scene/shaders/rain.frag.glsl` | Add two concentric corona meshes at radii 0.28/0.52 with opacity 0.10/0.05; use `fwidth`-based antialiased streak edges in rain shader |
+
+---
+
+## Accessibility issues
+
+- **A1** `keyHint` contrast 2.10:1 (FAIL) — fix: `color: rgba(201, 212, 255, 0.6)` → 5.3:1
+- **A2** WebGL flicker, ghost drift, fog animation not gated by `useReducedMotion` — screenshots 06 and 07 are indistinguishable, confirming the 3D layer ignores the preference
+- **A3** `input:focus { outline: none }` overrides `focus-visible` in older browsers — remove the `:focus` rule entirely
+- **A4** `favicon.ico` 404 on every load — add `public/favicon.svg` with a candle glyph
+- **A5** `Ledger`, `Settings`, `Cursor`, `MagneticButton`, `Fallback2D` components are missing — keyboard shortcuts `L` and `S` are advertised but do nothing; no magnetic buttons or wisp cursor
+EXIT 0

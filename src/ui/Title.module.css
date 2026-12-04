@@ -1,0 +1,68 @@
+/* Title.module.css */
+
+.titleScreen {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ink);
+  z-index: 40;
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  text-align: center;
+  padding: 0 var(--margin);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(48px, 10vw, 120px);
+  font-weight: 300;
+  letter-spacing: 0.22em;
+  color: var(--parchment);
+  line-height: 1;
+  overflow: hidden;
+  /* Each letter is a span with overflow hidden on the row */
+}
+
+.subtitle {
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: var(--moon);
+  opacity: 0.65;
+  max-width: 400px;
+}
+
+.enterBtn {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink);
+  background: var(--ember);
+  border: none;
+  border-radius: 32px;
+  padding: 14px 36px;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.15s, box-shadow 0.3s;
+  box-shadow: 0 0 0 0 var(--ember);
+}
+
+.enterBtn:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+  box-shadow: 0 0 24px 2px rgba(255, 154, 60, 0.35);
+}
+
+.enterBtn:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}

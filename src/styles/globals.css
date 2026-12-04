@@ -1,0 +1,136 @@
+@import "./tokens.css";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  background: var(--ink);
+  color: var(--parchment);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Accessible focus rings across all interactive elements */
+*:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+  border-radius: 2px;
+}
+
+/* Utility: small-caps label */
+.label {
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--moon);
+}
+
+/* Utility: mono stats */
+.mono {
+  font-family: var(--font-mono);
+  font-size: 14px;
+}
+
+/* Buttons reset */
+button {
+  all: unset;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+  border-radius: 2px;
+}
+
+/* Inputs reset */
+input,
+textarea {
+  font-family: var(--font-body);
+  color: var(--parchment);
+  background: transparent;
+  border: none;
+}
+
+input:focus-visible,
+textarea:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+  border-radius: 2px;
+}
+
+/* Reduced motion: disable all animations/transitions */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Timer numerals */
+.timer-display {
+  font-family: var(--font-display);
+  font-size: clamp(96px, 18vw, 260px);
+  font-variant-numeric: tabular-nums;
+  font-weight: 300;
+  color: var(--parchment);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+/* Panel / glass panel */
+.panel {
+  background: color-mix(in srgb, var(--night) 70%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid color-mix(in srgb, var(--moon) 15%, transparent);
+  border-radius: 4px;
+}
+
+/* Screen-reader only */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* Wisp cursor: hide the native pointer only when the custom one is active (fine pointer, motion allowed) */
+html.wisp-cursor,
+html.wisp-cursor * {
+  cursor: none !important;
+}
+html.wisp-cursor input[type="text"],
+html.wisp-cursor input[type="number"] {
+  cursor: text !important;
+}

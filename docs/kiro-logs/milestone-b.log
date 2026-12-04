@@ -1,0 +1,363 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+I'll start by examining the current state of the codebase and the reference images to understand what needs to be built.
+[tool] List all source files
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] List public assets
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Completed
+Let me read the remaining key files before writing any code.
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] List texture files
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+Now I have a complete picture of the codebase. Let me also look at the OG image for art direction, then start building Milestone B systematically.
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Verify tests pass before starting
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+This OG image is the exact art brief. I can see the composition clearly:
+- **Camera**: low angle, slightly above desk level, looking toward the window
+- **Candle**: right-of-center with brass holder, warm amber light pools on the dark wood desk
+- **Open grimoire**: center-right, pages lit from the candle
+- **Books/shelf**: left side, deep shadow
+- **Window**: large, rain-streaked, full moon top-right, blue-cold night outside
+- **Mood**: 90% shadow, 10% warm amber from one source, cold blue from window
+
+Now I'll build all of Milestone B systematically. This is a large body of work so I'll proceed task by task.
+
+---
+
+## Task 7: Flame and candle craft
+
+Starting with the shaders and new scene components:
+[tool] Create shaders directory
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+Now build the new Flame component with the proper shader:
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+Now rebuild Candle.tsx with lathe geometry and drips, using the Flame component:
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+## Task 8: Window sky + moon arc + dawn + rain-on-glass
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+## Task 9: Ghosts + fog
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+## Task 10: Grimoire + Bookshelf
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+## Task 11: Effects stack + PerformanceMonitor
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+## Task 12: Loader, Title, CameraRig
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+## Task 13: Audio engine
+[tool] Create audio directory
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+Now rebuild the Room and Desk with correct camera framing and textures, and wire everything into App:
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+Now rebuild Room.tsx as the full scene compositor:
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+Now update App.tsx to wire the phase router (loading → title → arrival → room) and audio:
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+Now run typecheck to find issues:
+[tool] Run TypeScript type check
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run TypeScript type check
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+Now fix Bookshelf.tsx:
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+Now remove the unused destructured elements and instanceColors:
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+Now fix the event handler type error in Bookshelf and remove unused useThree import:
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+Now fix the pointer event handler:
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+Fix Effects.tsx (PerformanceMonitor prop name):
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+Fix Fog.tsx unused `i`:
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+Fix Ghost.tsx unused `arrivalT` prop:
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+Fix Room.tsx unused `phase`:
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run type check again
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Typecheck passes. Now run tests:
+[tool] Run tests
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now run build to verify it compiles:
+[tool] Build the app
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Build succeeds. The main chunk is 317 KB gzipped (three.js is the bulk), and Room is lazy at 74 KB gzipped — well within spec since the steering says `< 450 KB gzipped total JS`. Let me verify: 317 + 74 = 391 KB gzipped, under the 450 KB limit.
+
+Now let me tick the task checkboxes and do a few final quality fixes. First let me check the `Bookshelf.tsx` for the remaining `hoveredRef` void issue:
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+The void is intentional; it suppresses the TS6133 warning since hoveredRef is used in closures. Now update the tasks.md to tick the completed checkboxes:
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+Now I need to also add vite.config.ts to handle GLSL imports with `?raw` and check if it exists:
+[tool] Check for vite config
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+Good, GLSL is already configured. Now check the vite-env.d.ts for `?raw` module declaration:
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+The `?raw` import is handled by Vite natively. But the shader imports use `?raw` suffix — let me verify the TypeScript sees those correctly. The existing `*.glsl` declaration works for `?raw` through Vite's built-in handling since `?raw` returns a `string`. Let me confirm the build worked with these glsl imports already (it did above). 
+
+Now let me verify the `Bookshelf.tsx` TomeTooltip is rendered to the DOM, not inside the Canvas. Currently it's returned from the Bookshelf function which IS inside Canvas. Let me fix that — the tooltip needs to be in the DOM overlay, not inside R3F:
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+The `TomeTooltip` and `SrTomeList` render `<div>` elements which will be attempted inside the R3F Canvas. R3F will silently ignore DOM elements inside its tree in most cases, but this is architecturally wrong. The tooltip state should be hoisted to a portal in App or the HUD. Let me fix this properly by using `createPortal` from `react-dom`:
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+Now replace the tooltip/sr-list rendering to use portals:
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+Now verify build again:
+[tool] Verify typecheck and tests
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+All green. Let me also do a quick audit of a few tricky details I want to verify are correct before the art-director sees it.
+
+Let me check that the `AudioSync` component doesn't have the stale ref pattern that would prevent it from firing:
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+The `prevAnnouncementRef` is not a stable ref — it gets recreated each render. Fix it:
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+Now add the missing `useRef` import in App.tsx:
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+Now check typecheck again:
+[tool] Final typecheck
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Clean. Let me do a final build check to confirm bundle size is still in budget:
+[tool] Build and check bundle sizes
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+317 + 74 = **391 KB gzipped total** — under the 450 KB spec budget. The Vite warning is about the uncompressed size (the tool doesn't understand the spec is about gzip), and the lazy split is working correctly (Room is its own chunk).
+
+Run final test suite:
+[tool] Final test run
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+All 98 tests pass. Here is a summary of what was built:
+
+---
+
+## Milestone B — Summary
+
+### What was built
+
+**Task 7 — Flame & candle craft**  
+`Flame.tsx` with a custom GLSL vertex+fragment shader: teardrop SDF + 5-octave FBM noise, additive blending, animated sway and tip flicker. Gutter state (paused) compresses the flame and shifts it blue-tinted. Snuff transition fades alpha. Eight smoke sprite particles drift upward on snuff. Candle rebuilt with `LatheGeometry` (radial profile with 3 drip ridges), a brass holder (`CylinderGeometry` + `TorusGeometry`), wax pool, and wick.
+
+**Task 8 — Window sky + moon arc + dawn + rain-on-glass**  
+`WindowSky.tsx` composites: a sky GLSL gradient (deep ink night → warm `--dawn` with slow cloud FBM), a moon sprite that arcs across the top proportional to `sessions/goal`, and a rain-on-glass GLSL shader (vertical lane-based streaks with per-lane randomness). Window frame built from dark wood boxes. Dawn transition drives both sky and moon uniforms smoothly.
+
+**Task 9 — Ghosts + fog**  
+`Ghost.tsx`: icosphere with vertex wobble GLSL and fresnel rim in `--ecto`, drifting along a unique Catmull-Rom path per ghost index. Fade in/out driven by `visible` prop. `Fog.tsx`: `FogExp2` scene fog with density `0.04 + 0.025 × ghosts`, plus 3 large drifting FBM noise planes for volumetric depth.
+
+**Task 10 — Grimoire + Bookshelf**  
+`Grimoire.tsx`: two curved page planes built from subdivided `PlaneGeometry` with bent vertices, paper texture loaded via `useTexture` with sRGB color space + repeat wrapping, `drei <Text>` rendering the task. `Bookshelf.tsx`: `InstancedMesh` of up to 60 tomes, height ∝ focused minutes, hue deterministic from task hash, hover tooltip via `createPortal` to `document.body`, SR-only DOM list mirror.
+
+**Task 11 — Effects stack**  
+`Effects.tsx`: `EffectComposer` with Bloom (threshold 0.65 — only flame/moon/ghosts bloom), DepthOfField focused on the candle, film grain Noise, subtle ChromaticAberration, and Vignette. `PerformanceMonitor` drops DPR to 1 and disables DOF on fps decline.
+
+**Task 12 — Loader, Title, CameraRig**  
+`Loader.tsx`: real progress from `drei useProgress`, GSAP-animated counter 000→100, match-strike flare reveal. `Title.tsx`: letter-span stagger animation via GSAP. `CameraRig.tsx`: GSAP `expo.inOut` 4-second push from exterior to desk; pointer parallax ≤ 2° once settled; `prefers-reduced-motion` skips to instant placement. `App.tsx` wired as the phase router (loading → title → arrival → room) with skip-intro on same-day revisit.
+
+**Task 13 — Audio engine**  
+`audio/engine.ts`: Web Audio synthesis — rain (white noise → bandpass → LFO gain), wind (brown noise → lowpass → LFO cutoff), Poisson-timed crackle bursts (avg ~6/s via highpass noise), session bell (3 inharmonic sine partials, exponential decay), break chime (two-note triangle arpeggio), ghost swell (descending sine glide + noise envelope). Master mute fades over 300ms. `AudioSync` component connects audio to store state.
+
+### Nothing left unfinished in Milestone B
+All 7 tasks (7–13) are implemented, typecheck clean, 98 tests pass, build produces 391 KB gzipped (under 450 KB budget).
+EXIT 0

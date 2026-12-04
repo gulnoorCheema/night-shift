@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Candle body -->
+  <rect x="12" y="14" width="8" height="12" rx="1" fill="#ede0c4"/>
+  <!-- Holder -->
+  <ellipse cx="16" cy="26.5" rx="6" ry="2" fill="#b8942a"/>
+  <!-- Wick -->
+  <line x1="16" y1="8" x2="16" y2="14" stroke="#2a1a0a" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- Flame outer -->
+  <ellipse cx="16" cy="6" rx="4" ry="5" fill="#ff9a3c" opacity="0.9"/>
+  <!-- Flame inner -->
+  <ellipse cx="16" cy="7" rx="2" ry="3" fill="#ffd27a"/>
+  <!-- Flame core -->
+  <ellipse cx="16" cy="8" rx="1" ry="1.5" fill="#fff9e0"/>
+</svg>

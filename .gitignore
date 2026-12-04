@@ -1,0 +1,13 @@
+# NOTE: never ignore .kiro/ — it is required for Kiroween judging.
+node_modules/
+dist/
+.vercel/
+.DS_Store
+*.log
+.env
+.env.*
+coverage/
+.playwright-mcp/
+.claude/
+# Kiro run transcripts are part of the submission evidence
+!docs/kiro-logs/*.log
