@@ -9,9 +9,8 @@ dist/
 coverage/
 .playwright-mcp/
 .claude/
-# Kiro run transcripts are part of the submission evidence
-!docs/kiro-logs/*.log
 .vercel
 .env*
-# Private submission draft (kept locally, not part of the project)
-docs/SUBMISSION.md
+# Working notes, logs and drafts stay local
+docs/
+public/models/ASSETS.md

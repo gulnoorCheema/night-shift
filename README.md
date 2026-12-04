@@ -36,7 +36,6 @@ npm run dev
 Open http://localhost:5173. Tests: `npm test` · Type check: `npm run typecheck` · Lint: `npm run lint`.
 
 ## How Kiro was used
-See [docs/KIRO_USAGE.md](docs/KIRO_USAGE.md) for the full log. In short:
 - **Spec-driven:** `.kiro/specs/night-shift/`: EARS requirements, a design with a pure timer state
   machine and 9 correctness properties, and milestone-ordered tasks.
 - **Steering:** `.kiro/steering/`: product, tech, structure, and a file-matched design system that
@@ -45,7 +44,6 @@ See [docs/KIRO_USAGE.md](docs/KIRO_USAGE.md) for the full log. In short:
   spawn, type-check after every write and run the tests on stop; Playwright MCP for screenshot
   verification) and `.kiro/agents/art-director.json` (visual QA through Playwright MCP).
 - **Property-based testing:** fast-check tests for every property; they caught three real bugs.
-- Art direction notes, screenshots and briefs: [docs/art-direction/](docs/art-direction/).
 
 ## Tech
 Vite, React, TypeScript, three.js (react-three-fiber, drei, postprocessing), custom GLSL shaders,
@@ -53,7 +51,7 @@ GSAP, zustand, zod, Web Audio, Vitest, fast-check.
 
 ## Credits
 - 3D models: [Poly Haven](https://polyhaven.com) (CC0): brass candleholders, encyclopedia book set,
-  gothic cabinet, lantern. Details in [public/models/ASSETS.md](public/models/ASSETS.md).
+  gothic cabinet, lantern.
 - Wood and paper textures and the share image were generated for this project.
 - All audio is synthesized in code; no recorded music or samples.
 
