@@ -13,3 +13,5 @@ coverage/
 !docs/kiro-logs/*.log
 .vercel
 .env*
+# Private submission draft (kept locally, not part of the project)
+docs/SUBMISSION.md

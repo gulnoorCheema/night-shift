@@ -4,7 +4,7 @@
 
 Kiroween 2026 · Category: **Costume Contest** · Built with [Kiro](https://kiro.dev)
 
-**Live app:** https://night-shift-fawn.vercel.app · **Demo video:** _TBD_
+**Live app:** https://night-shift-fawn.vercel.app
 
 ![Night Shift: a candlelit desk under an arched, rain-streaked window](public/og.jpg)
 

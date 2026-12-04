@@ -19,6 +19,7 @@ import { Fog } from "./Fog";
 import { Effects } from "./Effects";
 import { CameraRig } from "./CameraRig";
 import { Ghost } from "./Ghost";
+import { AmbientGhosts } from "./AmbientGhosts";
 import { Bookshelf } from "./Bookshelf";
 import { BookStack, LanternModel } from "./Models";
 import { useNightStore } from "../store/useNightStore";
@@ -131,7 +132,10 @@ export function Room({ cameraPhase, onArrived }: RoomProps) {
         </Suspense>
       </group>
 
-      {/* ---- Ghosts (up to 7) ---- */}
+      {/* ---- The flock circling the room; held back while the candle burns ---- */}
+      <AmbientGhosts />
+
+      {/* ---- Ghosts that got in: one per distraction (up to 7) ---- */}
       {GHOST_SLOTS.map((i) => (
         <Ghost key={i} index={i} arrivalT={0} visible={i < ghostCount} />
       ))}
